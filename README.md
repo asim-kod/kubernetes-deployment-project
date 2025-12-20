@@ -5,6 +5,12 @@
 ## 🏗️ Architecture Flow
 
 <p align="center">
+  <img src="./images/MongoDB_Arch_Flow.png" width="850">
+</p>
+
+## ⚙️ Deployment Flow
+
+<p align="center">
   <img src="./images/MongoDB_Deployment_Flow.png" width="850">
 </p>
 
