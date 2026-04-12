@@ -1,6 +1,6 @@
 # 🚀 Kubernetes Deployment — MongoDB & Mongo-Express
 
-> A lightweight Kubernetes setup demonstrating a stateful MongoDB database with persistent storage and a Mongo-Express UI.
+> A lightweight Kubernetes setup demonstrating persistent storage for a MongoDB database and a Mongo-Express UI.
 
 ## 🏗️ Architecture Flow
 
@@ -18,10 +18,12 @@
 - This project deploys **MongoDB** and **Mongo-Express** on Kubernetes using a clean and modular structure.  
 - MongoDB uses **PersistentVolume + PersistentVolumeClaim** to ensure data remains intact even during pod restarts.  
 - Configuration is managed through a **ConfigMap**, while credentials are securely stored using **Secrets**.  
-- Mongo-Express connects internally to MongoDB through a service and provides a simple web-based UI.
+- Mongo-Express connects internally to MongoDB via a ClusterIP Service, ensuring secure backend communication.
 
 ## 🎯 What This Project Demonstrates
-- Running a **stateful database** on Kubernetes  
-- Clean separation of configuration and sensitive data  
-- Persistent storage handling  
-- Internal service-to-service communication  
+- Managing persistent storage for databases on Kubernetes.  
+- Clean separation of configuration and sensitive data
+- Internal service-to-service communication
+- Utilizing a Deployment with single-replica persistence (Ideal for Minikube/Dev environments).
+
+**Note:** This project uses kind: Deployment to manage the MongoDB pod, which is suitable for standalone instances in development/Minikube environments. For production clusters requiring high availability and replication, a StatefulSet would be the recommended approach. 
