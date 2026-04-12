@@ -26,4 +26,4 @@
 - Internal service-to-service communication
 - Utilizing a Deployment with single-replica persistence (Ideal for Minikube/Dev environments).
 
-**Note:** This project uses kind: Deployment to manage the MongoDB pod, which is suitable for standalone instances in development/Minikube environments. For production clusters requiring high availability and replication, a StatefulSet would be the recommended approach. 
+> **Note:** This project uses `kind: Deployment` to manage the MongoDB pod, which is suitable for standalone instances in development/Minikube environments. For production clusters requiring high availability and replication, a `StatefulSet` would be the recommended approach. 
